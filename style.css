@@ -1,0 +1,178 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800;900&display=swap');
+
+:root {
+  font-family: 'Nunito Sans', Arial, sans-serif;
+  color: #2d2b4e;
+  background: #55536a;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  background: #55536a;
+}
+
+.login-modal {
+  position: relative;
+  width: min(620px, 100%);
+  min-height: 400px;
+  padding: 18px 30px 30px;
+  border-radius: 48px;
+  background: #fff;
+  box-shadow: 0 14px 38px rgba(22, 20, 47, .12);
+}
+
+.close-button {
+  position: absolute;
+  top: 12px;
+  right: 25px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #292744;
+  font: 900 31px/1 Arial, sans-serif;
+  cursor: pointer;
+}
+
+.brand-logo {
+  display: block;
+  width: 76px;
+  height: 88px;
+  object-fit: contain;
+  margin: 0 auto -8px;
+}
+
+h1 {
+  margin: 0 0 12px;
+  text-align: center;
+  color: #2d2b4e;
+  font-size: 24px;
+  line-height: 1.35;
+  font-weight: 900;
+  letter-spacing: -.35px;
+}
+
+.login-form { display: flex; flex-direction: column; }
+
+.field { display: flex; flex-direction: column; }
+.field label {
+  margin: 0 0 6px;
+  font-size: 16px;
+  line-height: 1.35;
+  font-weight: 800;
+}
+
+.field input {
+  width: 100%;
+  height: 43px;
+  padding: 0 12px;
+  border: 1px solid #9999a8;
+  border-radius: 5px;
+  outline: none;
+  background: #fff;
+  color: #282744;
+  font: inherit;
+  font-size: 16px;
+}
+
+.field input:focus {
+  border-color: #8245f5;
+  box-shadow: 0 0 0 2px rgba(130, 69, 245, .12);
+}
+
+.password-field { margin-top: 22px; }
+
+.forgot-link {
+  align-self: flex-start;
+  margin-top: 11px;
+  color: #8245ed;
+  text-decoration: none;
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 900;
+}
+
+.login-button {
+  height: 48px;
+  margin-top: 10px;
+  border: 0;
+  border-radius: 26px;
+  background: #813ff1;
+  color: #fff;
+  font: 900 19px 'Nunito Sans', Arial, sans-serif;
+  cursor: pointer;
+  transition: background .15s ease, transform .15s ease;
+  
+  /*text-align: center;*/
+  /*text-decoration: none;*/
+  /*padding: 10px;*/
+}
+.login-button:hover { background: #7130df; }
+.login-button:active { transform: translateY(1px); }
+
+.signup-prompt {
+  margin: 12px 0 17px;
+  text-align: center;
+  color: #171717;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 600;
+}
+.signup-prompt a {
+  color: #8245ed;
+  text-decoration: none;
+  font-weight: 900;
+}
+
+.separator {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #9998aa;
+  font-size: 13px;
+  font-weight: 900;
+}
+.separator span { flex: 1; height: 1px; background: #9998aa; }
+.separator b { font-weight: 900; }
+
+.passwordless-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 19px;
+  color: #302e50;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 900;
+}
+.chevron {
+  width: 13px;
+  height: 13px;
+  border-top: 4px solid #302e50;
+  border-right: 4px solid #302e50;
+  transform: rotate(45deg);
+  border-radius: 1px;
+}
+
+@media (max-width: 520px) {
+  .page { padding: 0; }
+  .login-modal {
+    min-height: 100vh;
+    border-radius: 30px;
+    padding: 42px 24px 30px;
+  }
+  h1 { font-size: 22px; }
+  .close-button { top: 12px; right: 18px; }
+}
